@@ -4,5 +4,5 @@
 4. Keep methods really small. A method should only be a handful of lines long. If it's longer, this is an indication that it should be broken into submethods. A method should do ONE THING.
 5. Keep classes pretty small as well. Classes should be pretty cohesive (meaning that many of the methods should include many of the parameters). If they don't, this may be an indication that subclasses can be created.
 5. Follow the principles of Test-Driven Design (see below).
-6. TEST EVERYTHING. Refactoring without full coverage tests to detect breaks is a recipe for code rot.
+6. TEST EVERYTHING. Refactoring without full coverage tests to detect breaks is a recipe for code rot because, absent test coverage, it makes people hesitant to refactor.
 7. The job is not done once the program works. Refactor, refactor, refactor.
