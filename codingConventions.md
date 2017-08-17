@@ -6,3 +6,6 @@
 5. Follow the principles of Test-Driven Design (see below).
 6. TEST EVERYTHING. Refactoring without full coverage tests to detect breaks is a recipe for code rot because, absent test coverage, it makes people hesitant to refactor.
 7. The job is not done once the program works. Refactor, refactor, refactor.
+8. Work on one thing at a time. Only commit one thematic change at a time.
+9. Commit often.
+10. Never work from the master branch.
