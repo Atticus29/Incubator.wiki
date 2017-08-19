@@ -12,14 +12,14 @@ Martin, Robert C. Clean Code: A Handbook of Agile Software Craftsmanship (Kindle
 
 # Compartmentalize/Modularize
 
-4. Keep methods really small (<20 lines is a good rule of thumb). A method should only be a handful of lines long. If it's longer, this is an indication that it should be broken into submethods. A method should do ONE THING.
+1. Keep methods really small (<20 lines is a good rule of thumb). A method should only be a handful of lines long. If it's longer, this is an indication that it should be broken into submethods. A method should do ONE THING.
 5. Keep classes pretty small as well. Classes should be cohesive (meaning that many of the methods should include many of the properties). If they don't, this may be an indication that subclasses can be created.
 6. Open-closed principle (OCP): software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 7. Methods should take as few arguments as possible. A method that takes no arguments is ideal, one is totally normal, two is ok but sometimes very sensible, e.g. add(x,y). Three should be rare, and more than three screams for a refactor.
 8. Avoid side effects: functions shouldn't do weird secret things that their names don't describe.
 
 # Testing
-5. Follow the principles of Test-Driven Design (see below).
+1. Follow the principles of Test-Driven Design (see below).
 6. TEST EVERYTHING. Refactoring without full coverage tests to detect breaks is a recipe for code rot because, absent test coverage, it makes people hesitant to refactor.
 7. The job is not done once the program works. Refactor, refactor, refactor.
 
@@ -32,8 +32,10 @@ Martin, Robert C. Clean Code: A Handbook of Agile Software Craftsmanship (Kindle
 
 
 # Comments
+1. Avoid comments whenever possible. If the intent of the code is not clear from the code itself, this is an indication that variable and method names should change and/or that something should be refactored.
+2. There are some rare occasions when commenting is warranted or useful (e.g., when the intuitive thing to do didn't work), but almost all of these exceptions explain WHY the code is the way it is vs. HOW it works.
 
 # Workflow/Version tracking
-8. Work on one thing at a time. Only commit one thematic change at a time.
+1. Work on one thing at a time. Only commit one thematic change at a time.
 9. Commit often.
 10. Never work from the master branch.
