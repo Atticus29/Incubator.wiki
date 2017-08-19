@@ -13,7 +13,7 @@ Martin, Robert C. Clean Code: A Handbook of Agile Software Craftsmanship (Kindle
 # Compartmentalize/Modularize
 
 4. Keep methods really small (<20 lines is a good rule of thumb). A method should only be a handful of lines long. If it's longer, this is an indication that it should be broken into submethods. A method should do ONE THING.
-5. Keep classes pretty small as well. Classes should be cohesive (meaning that many of the methods should include many of the parameters). If they don't, this may be an indication that subclasses can be created.
+5. Keep classes pretty small as well. Classes should be cohesive (meaning that many of the methods should include many of the properties). If they don't, this may be an indication that subclasses can be created.
 6. Open-closed principle (OCP): software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 7. Methods should take as few arguments as possible. A method that takes no arguments is ideal, one is totally normal, two is ok but sometimes very sensible, e.g. add(x,y). Three should be rare, and more than three screams for a refactor.
 8. Avoid side effects: functions shouldn't do weird secret things that their names don't describe.
